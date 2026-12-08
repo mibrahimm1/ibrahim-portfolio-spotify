@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 import { accentThemeList, defaultAccentThemeId, site } from '@/data/portfolioData';
 
@@ -44,6 +45,7 @@ export default function RootLayout({
       </head>
       <body className="bg-black text-white antialiased font-spotify">
         {children}
+        <Analytics />
       </body>
     </html>
   );
